@@ -43,7 +43,12 @@ GC57 si propone come:
 - una descrizione strutturale dei prodotti della forma  
   \[
   (A+x)(B+y)
-  \]
+  \] con A e B Termini noti
+
+  \[
+  (X)(B+y)
+  \] con solo B Termine noto
+  
 - una relazione che evidenzia come alcune combinazioni di divisori siano **informativamente rilevanti** rispetto ad altre;
 - un modello che mette in evidenza una “griglia” intrinseca ai numeri composti, indipendente da costruzioni ingegneristiche arbitrarie.
 
